@@ -3,7 +3,7 @@ termino: Tecnologías de mejora de la privacidad
 alias: PET o privacy enhancing technologies
 slug: tecnologias-de-mejora-de-la-privacidad
 categorias: [datos, tecnico]
-relacionados: [datos-sinteticos, aprendizaje-federado, anonimato-de-los-modelos]
+relacionados: [datos-sinteticos, aprendizaje-federado, anonimato-de-los-modelos, entorno-de-tratamiento-seguro]
 actualizado: 2026-08-16
 estado: publicado
 ---

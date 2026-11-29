@@ -5,7 +5,7 @@ slug: entorno-de-tratamiento-seguro
 categorias: [datos, gobernanza]
 relacionados: [reutilizacion-de-datos, tecnologias-de-mejora-de-la-privacidad, aprendizaje-federado, gobernanza-de-datos]
 actualizado: 2026-11-09
-estado: borrador
+estado: publicado
 ---
 
 Entorno físico o virtual, junto con los medios organizativos, que garantiza el cumplimiento del Derecho de la Unión y permite a la entidad que lo proporciona determinar y supervisar todas las acciones de tratamiento, incluidas la descarga, la exportación y el cálculo de datos derivados mediante algoritmos; así lo define el artículo 2.20 del [Reglamento (UE) 2022/868, de gobernanza de datos](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32022R0868). En la práctica, el usuario trabaja con los datos dentro del entorno sin recibirlos ni descargarlos: en lugar de compartir los datos, se da acceso a ellos.

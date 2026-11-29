@@ -2,7 +2,7 @@
  "titulo": "Glosario sobre IA y Derecho — The Legal Letters",
  "url": "https://glosario.thelegaletters.com",
  "licencia": "CC BY 4.0",
- "generado": "2026-11-01",
+ "generado": "2026-11-29",
  "terminos": [
   {
    "termino": "Adulación algorítmica",
@@ -43,7 +43,7 @@
     "ia-ofensiva",
     "navegador-con-ia"
    ],
-   "actualizado": "2026-09-12",
+   "actualizado": "2026-11-02",
    "extracto": "Sistema de IA que no se limita a devolver un resultado, sino que planifica y ejecuta por sí mismo una secuencia de acciones sobre herramientas y servicios externos —navegar, leer correo, invocar una API, contratar— para alcanzar un objetivo que se le ha encargado."
   },
   {
@@ -232,7 +232,9 @@
     "aprendizaje-automatico",
     "responsable-del-tratamiento"
    ],
-   "enlazado_desde": [],
+   "enlazado_desde": [
+    "entorno-de-tratamiento-seguro"
+   ],
    "actualizado": "2026-08-16",
    "extracto": "Modalidad de aprendizaje automático en la que varias fuentes de datos —dispositivos o servidores— colaboran para entrenar un modelo compartido manteniendo los datos descentralizados: en lugar de enviar los datos originales a un servidor central, cada fuente entrena localmente con los suyos y solo comparte…"
   },
@@ -311,6 +313,7 @@
    ],
    "enlazado_desde": [
     "espacio-de-pruebas-a-escala-de-la-union",
+    "evaluacion-de-impacto-derechos-fundamentales",
     "incidente-grave",
     "recuperacion-de-un-sistema-de-ia",
     "regimen-de-garantia-del-cumplimiento-de-la-oficina-de-ia",
@@ -535,7 +538,7 @@
     "perdida-de-control",
     "umbral-de-capacidad-critica"
    ],
-   "actualizado": "2026-08-16",
+   "actualizado": "2026-11-16",
    "extracto": "Instrumento voluntario, elaborado con la industria, que concreta cómo cumplir determinadas obligaciones del Reglamento (UE) 2024/1689."
   },
   {
@@ -696,7 +699,7 @@
     "material-de-abuso-sexual-infantil-sintetico",
     "sistema-de-ia-de-uso-general"
    ],
-   "actualizado": "2026-08-16",
+   "actualizado": "2026-11-16",
    "extracto": "Contenido de audio, imagen, vídeo o texto generado o manipulado artificialmente por un sistema de IA, en contraposición al producido directamente por una persona."
   },
   {
@@ -773,7 +776,7 @@
     "neurodatos",
     "verificacion-de-edad"
    ],
-   "actualizado": "2026-08-16",
+   "actualizado": "2026-11-16",
    "extracto": "Según el artículo 3.34 del Reglamento (UE) 2024/1689, los datos personales obtenidos a partir de un tratamiento técnico específico, relativos a las características físicas, fisiológicas o conductuales de una persona física, como imágenes faciales o datos dactiloscópicos."
   },
   {
@@ -1125,6 +1128,25 @@
    "extracto": "Técnica regulatoria que gradúa las obligaciones según el daño que un sistema puede causar, en lugar de imponer las mismas reglas a toda la IA."
   },
   {
+   "termino": "Entorno de tratamiento seguro",
+   "alias": "ETS o secure processing environment",
+   "slug": "entorno-de-tratamiento-seguro",
+   "slugs_antiguos": [],
+   "categorias": [
+    "datos",
+    "gobernanza"
+   ],
+   "relacionados": [
+    "reutilizacion-de-datos",
+    "tecnologias-de-mejora-de-la-privacidad",
+    "aprendizaje-federado",
+    "gobernanza-de-datos"
+   ],
+   "enlazado_desde": [],
+   "actualizado": "2026-11-09",
+   "extracto": "Entorno físico o virtual, junto con los medios organizativos, que garantiza el cumplimiento del Derecho de la Unión y permite a la entidad que lo proporciona determinar y supervisar todas las acciones de tratamiento, incluidas la descarga, la exportación y el cálculo de datos derivados mediante algoritmos; así lo…"
+  },
+  {
    "termino": "Envenenamiento de datos",
    "alias": "Data poisoning o envenenamiento de modelos",
    "slug": "envenenamiento-de-datos",
@@ -1223,10 +1245,11 @@
     "sistema-de-ia-de-alto-riesgo",
     "responsable-del-despliegue",
     "persona-afectada",
-    "supervision-humana"
+    "supervision-humana",
+    "autoridad-de-vigilancia-del-mercado"
    ],
    "enlazado_desde": [],
-   "actualizado": "2026-08-16",
+   "actualizado": "2026-11-23",
    "extracto": "Evaluación que el artículo 27 del Reglamento (UE) 2024/1689 impone antes de desplegar determinados sistemas de IA de alto riesgo."
   },
   {
@@ -1406,6 +1429,7 @@
     "calidad-de-los-datos"
    ],
    "enlazado_desde": [
+    "entorno-de-tratamiento-seguro",
     "tratamiento-de-categorias-especiales-para-corregir-sesgos"
    ],
    "actualizado": "2026-08-16",
@@ -2732,7 +2756,9 @@
     "fase-de-desarrollo",
     "responsable-del-tratamiento"
    ],
-   "enlazado_desde": [],
+   "enlazado_desde": [
+    "entorno-de-tratamiento-seguro"
+   ],
    "actualizado": "2026-08-16",
    "extracto": "Uso de datos ya recogidos —propios o ajenos— para construir un conjunto de entrenamiento."
   },
@@ -3185,7 +3211,8 @@
    "relacionados": [
     "datos-sinteticos",
     "aprendizaje-federado",
-    "anonimato-de-los-modelos"
+    "anonimato-de-los-modelos",
+    "entorno-de-tratamiento-seguro"
    ],
    "enlazado_desde": [
     "medios-razonablemente-utilizables"
@@ -3279,7 +3306,7 @@
    "enlazado_desde": [
     "motor-de-busqueda-en-linea-de-muy-gran-tamano"
    ],
-   "actualizado": "2026-08-16",
+   "actualizado": "2026-11-16",
    "extracto": "Según el artículo 3.60 del Reglamento (UE) 2024/1689, un contenido de imagen, audio o vídeo generado o manipulado por una IA que se asemeja a personas, objetos, lugares, entidades o sucesos reales y que puede inducir a una persona a pensar erróneamente que son auténticos o verídicos."
   },
   {

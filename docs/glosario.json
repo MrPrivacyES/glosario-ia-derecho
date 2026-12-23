@@ -136,7 +136,9 @@
     "ajuste-fino",
     "riesgo-sistemico"
    ],
-   "enlazado_desde": [],
+   "enlazado_desde": [
+    "automejora-recursiva"
+   ],
    "actualizado": "2026-09-29",
    "extracto": "Conjunto de técnicas —y, a la vez, objetivo de investigación— con que se busca que un modelo de IA persiga efectivamente las intenciones, preferencias y valores de quienes lo desarrollan y lo usan, y no otros distintos."
   },
@@ -295,6 +297,25 @@
    ],
    "actualizado": "2026-08-16",
    "extracto": "Familia de técnicas que buscan recuperar datos personales a partir de un modelo ya entrenado, y que la CNIL exige ensayar antes de afirmar que un modelo es anónimo."
+  },
+  {
+   "termino": "Automejora recursiva",
+   "alias": "Recursive self-improvement (RSI)",
+   "slug": "automejora-recursiva",
+   "slugs_antiguos": [],
+   "categorias": [
+    "riesgos",
+    "tecnico"
+   ],
+   "relacionados": [
+    "perdida-de-control",
+    "alineacion",
+    "ia-de-frontera",
+    "superinteligencia"
+   ],
+   "enlazado_desde": [],
+   "actualizado": "2026-12-23",
+   "extracto": "Automatización completa de toda la cadena de investigación y desarrollo de IA, de modo que un sistema pasa a ser capaz de desarrollar de forma autónoma a su sucesor, que a su vez puede desarrollar el suyo, y así sucesivamente."
   },
   {
    "termino": "Autoridad de vigilancia del mercado",
@@ -1512,6 +1533,7 @@
     "evaluacion-de-modelos-de-ia-de-uso-general"
    ],
    "enlazado_desde": [
+    "automejora-recursiva",
     "perdida-de-control"
    ],
    "actualizado": "2026-09-12",
@@ -2300,7 +2322,9 @@
     "ia-de-frontera",
     "codigo-de-buenas-practicas"
    ],
-   "enlazado_desde": [],
+   "enlazado_desde": [
+    "automejora-recursiva"
+   ],
    "actualizado": "2026-12-21",
    "extracto": "Riesgo de que las personas dejen de poder dirigir, modificar o apagar de forma fiable un modelo de IA."
   },
@@ -3149,6 +3173,7 @@
     "riesgo-sistemico"
    ],
    "enlazado_desde": [
+    "automejora-recursiva",
     "bienestar-del-modelo"
    ],
    "actualizado": "2026-09-12",
